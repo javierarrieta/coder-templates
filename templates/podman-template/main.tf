@@ -163,8 +163,8 @@ resource "llm01_workspace_target" "workspace" {
 }
 
 # Pinned to the tag the running workspace actually uses. The registry publishes
-# both "v0.0.10" and "0.0.10" at the same digest
-# (sha256:dc9ce820fe127c83b0622faea5a1873e73b8a23bca840055aea512742c62fa69),
+# both "v0.0.13" and "0.0.13" at the same digest
+# (sha256:55ffe7ebe119f953297eaa94f9304c7ba9796383efc93919a0c263f8cb73eb3f),
 # which is also what "latest" points at right now -- never default to "latest",
 # it moves under you and breaks rollback.
 data "coder_parameter" "workspace_image" {
@@ -172,7 +172,7 @@ data "coder_parameter" "workspace_image" {
   display_name = "Workspace image"
   description  = "Workspace container image (registry/repo:tag)"
   type         = "string"
-  default      = "ghcr.io/javierarrieta/coder-workspaces-nix:v0.0.10"
+  default      = "ghcr.io/javierarrieta/coder-workspaces-nix:v0.0.13"
   mutable      = true
 }
 
